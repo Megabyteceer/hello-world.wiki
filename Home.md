@@ -17,6 +17,5 @@ function () {
 ```
 
 
-[Компоненты](Components-Overview)
-[Редактируемые поля](Fields Overview)
+[Компоненты](Components-Overview), [Редактируемые поля](Fields-Overview)
 
