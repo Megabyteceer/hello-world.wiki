@@ -9,7 +9,9 @@ I get 10 times more traffic from [Google][1] than from
 
 
 ```javascript
-  def foo
-    puts 'bar'
-  end
+function () {
+let a = b;
+let c = a + b;
+
+}
 ```
